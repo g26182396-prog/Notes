@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Always connected 🌍📓</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Lora:ital,wght@0,500;0,700;1,400&family=Outfit:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+
+<style id="page-expansion-fix">
+.book-scaler{width:min(94vw,1180px)!important;height:min(84vh,780px)!important}
+.book-container,.book{width:100%!important;height:100%!important}
+.page{overflow:hidden!important}
+.page-content{box-sizing:border-box!important;height:100%!important;overflow-y:auto!important;overflow-x:hidden!important;padding:34px 42px 42px!important}
+.page-content::-webkit-scrollbar,.extra-scroll::-webkit-scrollbar{width:5px}
+.page-content::-webkit-scrollbar-thumb,.extra-scroll::-webkit-scrollbar-thumb{background:rgba(70,50,40,.25);border-radius:10px}
+.timeline-item,.project-entry{break-inside:avoid}
+.project-desc,.timeline-desc,.about-bio{overflow-wrap:anywhere}
+.section-kicker{font:700 9px/1.4 Outfit,sans-serif;letter-spacing:2px;opacity:.48;text-transform:uppercase;display:block;margin-bottom:8px}
+.toolkit-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.toolkit-panel{padding:14px 10px;text-align:center;background:rgba(255,255,255,.45);border:1px solid rgba(70,50,40,.12);box-shadow:0 4px 12px rgba(40,25,15,.06)}
+.toolkit-panel .tool-icon{font-size:22px}.toolkit-panel h3{font:700 12px Outfit,sans-serif;margin:6px 0}.toolkit-panel p{font:400 9px/1.45 Lora,serif;opacity:.7;margin:0}
+.extra-scroll{height:100%;box-sizing:border-box;overflow-y:auto;padding:34px 42px 42px}
+.extra-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.extra-card{padding:18px;background:rgba(255,255,255,.45);border:1px solid rgba(70,50,40,.12);box-shadow:0 6px 16px rgba(40,25,15,.06)}
+.extra-card h3{font:700 15px Playfair Display,serif;margin:8px 0}.extra-card p{font:400 11px/1.6 Lora,serif;opacity:.72;margin:0}
+.memory-photo{height:100px;display:grid;place-items:center;background:linear-gradient(135deg,#eee1d2,#faf5ed);font-size:36px;margin-bottom:10px}
+.future-list{display:grid;gap:12px;margin-top:22px}.future-row{display:flex;gap:15px;align-items:center;padding:14px;background:rgba(255,255,255,.43);border-left:3px solid rgba(70,50,40,.18)}.future-row b{font:700 12px Outfit,sans-serif}.future-row span{font:400 10px Lora,serif;opacity:.7}
+.letter-lines{margin-top:25px}.letter-line{height:30px;border-bottom:1px solid rgba(70,50,40,.16)}
+.universe{text-align:center;margin-top:35px}.universe-symbol{font:400 75px Playfair Display,serif;opacity:.5}.universe p{font:italic 14px/1.7 Lora,serif;opacity:.7}
+.final-box{text-align:center;margin:35px 10px;padding:35px 20px;background:rgba(255,255,255,.45);box-shadow:0 8px 25px rgba(40,25,15,.07)}.final-box strong{font:400 48px Playfair Display,serif;opacity:.55}.final-box p{font:italic 16px/1.7 Lora,serif}.final-box span{font:700 8px Outfit,sans-serif;letter-spacing:2px;opacity:.45}
+@media(max-width:700px){
+.book-scaler{width:96vw!important;height:80vh!important}.page-content,.extra-scroll{padding:25px 24px 30px!important}.extra-grid{grid-template-columns:1fr}.toolkit-panels{grid-template-columns:1fr}
+}
+</style>
+
+</head>
+
+<body>
+
+  <canvas id="ambient-canvas"></canvas>
+
+  <div class="desk-spotlight"></div>
+
+  <div class="desk-decor coffee-ring"></div>
+  <div class="desk-decor pencil-line"></div>
+
+  <div class="desk-decor vintage-pen">
+    <div class="pen-body"></div>
+    <div class="pen-cap"></div>
+    <div class="pen-clip"></div>
+    <div class="pen-shadow"></div>
+  </div>
+
+  <div class="desk-decor desk-polaroid">
+    <div class="desk-polaroid-photo"></div>
+    <p class="desk-polaroid-caption">our love 💕 </p>
+    <div class="desk-polaroid-shadow"></div>
+  </div>
+
+  <div class="leaf-shadow-overlay"></div>
+
+  <div class="scene">
+
+    <div class="book-scaler" id="book-scaler">
+      <div class="book-container" id="book-container">
+        <div class="book" id="book">
+
+          <div class="back-cover-panel">
+            <div class="back-cover-inner">
+              <p class="back-cta-title">Let's Build<br>something cool for your birthday</p>
+              <div class="back-cta-divider">── ✦ ──</div>
+              <div class="back-social-row">
+                <a href="mailto:contact.ammugovi0711@gmail.com" class="back-social-link">📧 Email</a>
+                
+              </div>
+              <div class="back-social-row">
+                <a href="#" class="back-social-link">💼 LinkedIn</a>
+                <a href="#" class="back-social-link">🐦 Twitter</a>
+              </div>
+              <div class="back-social-row">
+                <a href="#" class="back-social-link">📸 Instagram</a>
+                <a href="#" class="back-social-link">🌐 Portfolio</a>
+              </div>
+              <div class="back-cta-divider">── ◆ ──</div>
+              <p class="back-tagline">Made with love bites ✨💖</p>
+              <span class="back-year">© 2025 September 26</span>
+            </div>
+          </div>
+
+          <div class="leaf" data-index="2">
+            <div class="page front paper">
+              <div class="page-content">
+                <div class="margin-line"></div>
+                <h2 class="page-heading">our love journey 🛤️</h2>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-dot active"></div>
+                    <div class="timeline-content">
+                      <span class="timeline-year"> 2025 sep 26</span>
+                      <h3 class="timeline-title">Started reading </h3>
+                      <p class="timeline-desc">i saw my baby because of hackathon and very beautiful 😍 love lifeline starts .The first msg i sent to her without telling hello or hi is enhancing farmer productivity through innovative technology solutions .
+             </p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                      <span class="timeline-date">october 22 </span>
+                      <h3 class="timeline-title">First Real heart wishes i got from her on my birthday that was my best birthday ever 🫂🌍</h3>
+                      <p class="timeline-desc">🥰Wish you a many more returns of the day my dear 🤭🥳stay strong, wanted to see you as a succeed person 💞Happy ah irru da🤗 and prove to your village raja paiyan na yaru nu kaami unga appa maari ellarum unna paathu madhika vendum🫰🏻dear💛 mathavanga porama padara mari oru life ah nee vazhanum nu aasa padran 💞focus on your career 🫂feeling very happy that i am also a page of your life's book ✨ini ff vilayaduratha korachiko ma 🤟🏻hope our journey will be eternal 🤌🏻 make your parents proud and finally my baby is now 18🥳🥳
+🤍💛🖤
+                      </p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                      <span class="timeline-year">2025 nov 11</span>
+                      <h3 class="timeline-title">she proposed me </h3>
+                      <p class="timeline-desc">enna pudichi sollalanu enakku theriyum na enkitta oru vishiyatha solla matranu romba feel pannan so she pampered me by telling love you avalukku vera annaikku periods etho sollita apde start aachi boon from the universe ✨💖
+                        UI.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-dot current"></div>
+                    <div class="timeline-content">
+                      <span class="timeline-year">2026 Jan 1 </span>
+                      <h3 class="timeline-title">Exam mudichitu veetukku poitom en baby family oda 3 Star hotel pona na crt ah 12 ku happy new year wish pannan notes la oru letter create panni </h3>
+                      <p class="timeline-desc">Babe happy new year 💕🥳
+My love😘:
+            As this New Year begins, my heart feels fuller than ever because I have you. When I look back at the year gone by, every beautiful memory has your smile in it, every happy moment carries your name, and every challenge feels lighter because you stood beside me.
+          You are not just my love, you are my comfort, my strength, and my happiness. With you, even ordinary days feel special, and every tomorrow feels worth dreaming about. Your presence has taught me the meaning of true love—patience, care, trust, and endless support.
+              This New Year, I don’t wish for riches or fame. I only wish for us—more laughter, more understanding, more memories, and a lifetime of holding hands through every season of life. I promise to love you deeper, respect you more, and stand by you no matter what comes our way.
+              Thank you for being the most beautiful chapter of my life. Thank you for choosing me every day. As the clock strikes midnight, know this—my heart chooses you again and again, today, tomorrow, and forever.
+      Happy New Year, my wifeyy 💕.
+With all my heart,
+Yours always ❤️✨ something unforgettable ✨</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="page-num">4</span>
+              <div class="corner-fold right-corner"></div>
+            </div>
+            <div class="page back paper">
+              <div class="page-content">
+                <div class="margin-line"></div>
+                <h2 class="page-heading">our Note ✏️</h2>
+
+                <form class="notebook-form" id="contact-form" onsubmit="event.preventDefault()">
+                  <div class="form-field">
+                    <label class="form-label" for="contact-name">Ammugovi</label>
+                    <input type="text" id="contact-name" class="form-input" placeholder="What should I call you?"
+                      required>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="contact-email">Email</label>
+                    <input type="email" id="contact-email" class="form-input" placeholder="your@email.com" required>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="contact-message">Message</label>
+                    <textarea id="contact-message" class="form-input form-textarea"
+                      placeholder="Let's talk about your idea..." required></textarea>
+                  </div>
+                  <button type="submit" class="form-submit" id="contact-submit">Send It 📨</button>
+                </form>
+
+                <div class="form-success" id="form-success" style="display: none;">
+                  <div class="success-seal">🕊️</div>
+                  <h3 class="success-title">Message Sent!</h3>
+                  <p class="success-text">Thanks for writing, <span id="success-user-name">Friend</span>!</p>
+                  <p class="success-subtext">Your letter is on its way. I'll get back to you at <strong
+                      id="success-user-email">your email</strong> within 24 hours. ☕</p>
+                  <button type="button" class="form-reset-btn" id="form-reset-btn">Write Another ✍️</button>
+                </div>
+
+                <p class="form-note" id="form-note-footer">* I'll get back within 24hrs ☕</p>
+              </div>
+              <span class="page-num left-num">5</span>
+            </div>
+          </div>
+
+
+          <div class="leaf" data-index="1">
+
+            <div class="page front paper">
+              <div class="page-content">
+                <div class="margin-line"></div>
+                <h2 class="page-heading">My Toolkit ⚡</h2>
+                <div class="skill-cloud">
+                  <span class="skill-tag hot">JavaScript</span>
+                  <span class="skill-tag">HTML5</span>
+                  <span class="skill-tag">CSS3</span>
+                  <span class="skill-tag hot">React</span>
+                  <span class="skill-tag">Node.js</span>
+                  <span class="skill-tag">TypeScript</span>
+                  <span class="skill-tag">Figma</span>
+                  <span class="skill-tag">Git</span>
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">Three.js</span>
+                </div>
+                <p class="doodle-note">
+                  ✏️ i am very happy now ava enna epdi choose panna therla but avala nalla pathukkanum avalothan ✨
+                </p>
+              </div>
+              <span class="page-num">2</span>
+              <div class="corner-fold right-corner"></div>
+            </div>
+            <div class="page back paper">
+              <div class="page-content">
+                <div class="margin-line"></div>
+                <h2 class="page-heading">Then today </h2>
+                <div class="project-entry">
+                  <span class="project-date">Aug  11 2026</span>
+                  <h3 class="project-name">Happy Birthday my dear baby 😘🫂</h3>
+                  <p class="project-desc">Love you in different way for you thangoo 🌍✨i am very lucky to have you baby 
+1. "You're the first person I want to tell when something beautiful happens."
+
+Being someone's first thought is one of the strongest signs of emotional closeness.
+
+2. "You're my favorite place to be."
+
+Women often remember how they make you feel more than where you take them.
+
+3. "You're the calm after every storm in my life." Feeling emotionally safe creates a deeper bond than constant excitement.
+
+4. "Every little thing you do makes me fall for you even more." Being appreciated for the little things often means more than grand romantic gestures.
+
+5. "You're the one my heart chooses every single day." Love feels strongest when it feels like a choice, not just an emotion.
+
+6. "Every love song suddenly makes sense because of you."
+
+When someone changes how you experience the world, they know they're truly special.
+
+7. "I'm lucky to have someone like you."
+
+Genuine gratitude makes a woman feel valued, not taken for granted.
+
+8. "I want to build every dream with you by my side." Women often connect deeply with someone who naturally includes them in their future.
+
+9. "With you, I have everything I truly need." Emotional fulfillment always outweighs material things in a healthy relationship.
+
+10. "You're my once-in-a-lifetime kind of person." Feeling irreplaceable is one of the most meaningful expressions of love.
+                    </p>
+                </div>
+                <div class="project-entry">
+                  <span class="project-date">Aug 11 2032</span>
+                  <h3 class="project-name">we celebratd our birthday as Husband and wife 🫰🏻🎶</h3>
+                  <p class="project-desc">Rendu perum nalla padichi work join panni veetla ok solli finally arrange marriage aagiduchi we are ver happy 🥰✨ After marriage romba happy ah aduthu aduthu vara ella birthday vum celebrate pannom 🥳🎂aprm engalukku baby poranthathu naa ponnu venum nu aasa pattan  en pondati maari azhaga 🤗💟aana avalukku enna maari boy baby venum nu aasa pattu irukka 🤭finally we got surprise our babys were twins 👣one boy and one girl then our life ver happy ✨💟
+                       .</p>
+                </div>
+                <div class="project-entry">
+                  <span class="project-date">Aug 11 2070</span>
+                  <h3 class="project-name">The 60th birthday ritual.</h3>
+                  <p class="project-desc">"En anbu manaiviye,Enaku 60 vayasu aayiduchu, nammaloada intha long journey romba azhaga pochu la. En life-la nee vanthathuku romba thanks baby 🐥🍼. Un love and support illama naan illa. Intha special day-la solren, I love you so much thangoo 🫂🌍. Happy Aruvatham Kalyanam!"
+                    .</p>
+                </div>
+              </div>
+              <span class="page-num left-num">3</span>
+            </div>
+          </div>
+
+          <div class="leaf" data-index="0">
+
+            <div class="page front cover-page">
+              <div class="cover-border"></div>
+
+              <div class="cover-badge">
+                <span class="badge-dot"></span>
+                <span class="badge-text">My dream about our life 🎶✨</span>
+              </div>
+
+              <div class="cover-content">
+                <div class="cover-monogram">CWA</div>
+                <div class="cover-ornament">✦ ──────── ✦</div>
+                <h1 class="cover-title">Stay blessed Baby God always with us Many more happy returns of the day chlm🎂🫂</h1>
+                <p class="cover-subtitle">You are my forever ❤️‍🩹</p>
+                <div class="cover-divider">── ◆ ──</div>
+                <p class="cover-tagline">Already unakke theriyum irunthalum solran I love you so much baby I need you I cant live without you baby enna vittu poidatha 🤟🏻🫴🏻</p>
+                <div class="cover-ornament">✦ ──────── ✦</div>
+                <p class="cover-tap-hint">tap to open our story babe💟🫰🏻→</p>
+              </div>
+
+              <div class="cover-sticker sticker-js">JS</div>
+              <div class="cover-sticker sticker-react">⚛️ React</div>
+              <div class="cover-sticker sticker-holo">FOREVER US ♾️</div>
+              <div class="cover-sticker sticker-love">Love make life beautiful Baby u made my life beautiful 😍💖🥰</div>
+
+              <div class="cover-strap">
+                <div class="strap-snap"></div>
+              </div>
+
+              <div class="bookmark-ribbon"></div>
+            </div>
+            <div class="page back paper">
+              <div class="page-content">
+                <div class="margin-line"></div>
+                <h2 class="page-heading">Our love story my dream with you 👣🤭🫰🏻</h2>
+                <div class="about-section">
+                  <div class="profile-avatar">
+                    <span class="avatar-emoji">💜🫶🏻💛</span>
+                  </div>
+                  <h3 class="about-name">Ammugovi</h3>
+                  <p class="about-role">Husband and Wife by birth 🫶🏻🫴🏻💟</p>
+                  <p class="about-location">📍 switzerland</p>
+                </div>
+                <p class="about-bio">
+                  Unna enakku romba pudikkum baby sathiyama nee illama oru second kooda nenachi pakka mudiyala 
+                  Nee enakku venum illa enakku theva i need you baby🌍❤️‍🩹 ennala perusa ethuvum vaangi mudiyala ippa aana future paaran ✨♾️
+                  i will anything for you ippa adjust panniko chlm unakku ithu pudikkum nu namburan wishing you a many more happy returns of the day di my dear 🫶🏻💛
+                  namma onna celebrate panra un first birthday namma eppavum marakka koodathu🎶✨ en ella naalaiyum birthday va maathuna 
+                  en chellathukku iniya pirantha naal vaazhthukkal!!! 
+                </p>
+                <div class="about-stats">
+                  <div class="stat-box">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Years Exp</span>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">My dream 🫶🏻</span>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">My dream 🫶🏻</span>
+                  </div>
+                </div>
+              </div>
+              <span class="page-num left-num">1</span>
+            </div>
+          </div>
+
+
+          <div class="leaf extra-leaf" data-index="3">
+            <div class="page front paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">CHAPTER 05 · OUR MEMORIES</span>
+                <h2 class="page-heading">Memory Gallery 📸</h2>
+                <div class="extra-grid">
+                  <div class="extra-card"><div class="memory-photo">🌅</div><h3>First memories</h3><p>The beginning of a story worth remembering.</p></div>
+                  <div class="extra-card"><div class="memory-photo">🎂</div><h3>Birthday moments</h3><p>Special days deserve their own pages.</p></div>
+                  <div class="extra-card"><div class="memory-photo">🫂</div><h3>Little moments</h3><p>The small moments often become the biggest memories.</p></div>
+                  <div class="extra-card"><div class="memory-photo">✨</div><h3>Unforgettable days</h3><p>Keep the moments that made the journey special.</p></div>
+                </div>
+              </div>
+              <span class="page-num">6</span>
+            </div>
+            <div class="page back paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">CHAPTER 06 · LITTLE THINGS</span>
+                <h2 class="page-heading">Things Worth Remembering 💌</h2>
+                <div class="future-list">
+                  <div class="future-row"><b>01</b><span>The random conversations.</span></div>
+                  <div class="future-row"><b>02</b><span>The unexpected smiles.</span></div>
+                  <div class="future-row"><b>03</b><span>The silly moments.</span></div>
+                  <div class="future-row"><b>04</b><span>The memories still waiting to happen.</span></div>
+                </div>
+              </div>
+              <span class="page-num left-num">7</span>
+            </div>
+          </div>
+
+          <div class="leaf extra-leaf" data-index="4">
+            <div class="page front paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">CHAPTER 07 · THE FUTURE</span>
+                <h2 class="page-heading">Our Dream Timeline 👣</h2>
+                <div class="future-list">
+                  <div class="future-row"><b>01</b><span>Keep learning, growing and building a beautiful future.</span></div>
+                  <div class="future-row"><b>02</b><span>Celebrate every small achievement.</span></div>
+                  <div class="future-row"><b>03</b><span>Collect places, stories and memories.</span></div>
+                  <div class="future-row"><b>04</b><span>Keep turning ordinary days into memories.</span></div>
+                </div>
+              </div>
+              <span class="page-num">8</span>
+            </div>
+            <div class="page back paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">CHAPTER 08 · LETTERS</span>
+                <h2 class="page-heading">A Letter Kept Safe ✉️</h2>
+                <div class="letter-lines">
+                  <div class="letter-line"></div><div class="letter-line"></div><div class="letter-line"></div>
+                  <div class="letter-line"></div><div class="letter-line"></div><div class="letter-line"></div>
+                  <div class="letter-line"></div><div class="letter-line"></div>
+                </div>
+              </div>
+              <span class="page-num left-num">9</span>
+            </div>
+          </div>
+
+          <div class="leaf extra-leaf" data-index="5">
+            <div class="page front paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">CHAPTER 09 · OUR LITTLE UNIVERSE</span>
+                <h2 class="page-heading">A Sky Full of Memories 🌌</h2>
+                <div class="universe">
+                  <div class="universe-symbol">✦ · ✧ · ⋆<br>∞<br>⋆ · ✧ · ✦</div>
+                  <p>Every memory is another little star in the same sky.</p>
+                </div>
+              </div>
+              <span class="page-num">10</span>
+            </div>
+            <div class="page back paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">CHAPTER 10 · THE NEXT CHAPTER</span>
+                <h2 class="page-heading">One Story. Many Chapters. ♾️</h2>
+                <div class="final-box">
+                  <strong>∞</strong>
+                  <p>The page may end here, but the story has more pages waiting to be written.</p>
+                  <span>THE NEXT CHAPTER IS WAITING</span>
+                </div>
+              </div>
+              <span class="page-num left-num">11</span>
+            </div>
+          </div>
+
+          <div class="leaf extra-leaf" data-index="6">
+            <div class="page front paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">EXTRA SPACE</span>
+                <h2 class="page-heading">Memory Locker 🔐</h2>
+                <div class="final-box">
+                  <strong>🔒</strong>
+                  <p>A quiet place for memories that deserve their own page.</p>
+                  <span>PAGE SAVED IN OUR STORY</span>
+                </div>
+              </div>
+              <span class="page-num">12</span>
+            </div>
+            <div class="page back paper">
+              <div class="extra-scroll">
+                <span class="section-kicker">EXTRA SPACE</span>
+                <h2 class="page-heading">Still More Pages… 📖</h2>
+                <div class="extra-grid">
+                  <div class="extra-card"><h3>∞</h3><p>memories to make</p></div>
+                  <div class="extra-card"><h3>∞</h3><p>stories to tell</p></div>
+                  <div class="extra-card"><h3>∞</h3><p>chapters to write</p></div>
+                  <div class="extra-card"><h3>✦</h3><p>moments to remember</p></div>
+                </div>
+              </div>
+              <span class="page-num left-num">13</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="spine-shadow"></div>
+      </div>
+    </div>
+
+
+    <div class="nav-controls" id="nav-controls">
+      <button class="nav-btn" id="prev-btn" disabled>← Prev</button>
+      <span class="nav-indicator" id="nav-indicator">Cover</span>
+      <button class="nav-btn" id="next-btn">Next →</button>
+    </div>
+
+
+    <div class="hud-bottom-right">
+      <button id="reset-btn" class="reset-circle-btn" title="Reset Book">↺</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
